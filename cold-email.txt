@@ -12,7 +12,7 @@ Most fix it by {{oldWay}}, which costs {{cost: hours/$/churn}}.
 {{product}} does {{oneOutcome}} in {{timeframe}}, no {{friction: new tool/migration}}.
 {{peer}} got {{specificResult}} in {{days}} days.
 
-Worth a look? Reply "send" and I'll share the 2-min teardown for {{company}} — no call needed.
+Open to it? Reply "send" for the 2-min teardown for {{company}} — no call needed.
 — {{sender}}, {{title}}
 P.S. Wrong person? Point me to who owns {{pain}} and I'll disappear.
 
