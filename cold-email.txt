@@ -1,0 +1,20 @@
+SUBJECT (pick 1):
+1. {{firstName}}, quick idea for {{company}}
+2. {{pain}} at {{company}}?
+3. Saw {{trigger}} — worth 12 min?
+4. {{result}} without {{hatedTask}}
+
+OPENER (fill 2 blanks):
+Hi {{firstName}} — saw {{trigger: launch/hire/post}}. Teams like {{peer}} usually hit {{pain}} right after that.
+
+EMAIL:
+Most fix it by {{oldWay}}, which costs {{cost: hours/$/churn}}.
+{{product}} does {{oneOutcome}} in {{timeframe}}, no {{friction: new tool/migration}}.
+{{peer}} got {{specificResult}} in {{days}} days.
+
+Worth a look? Reply "send" and I'll share the 2-min teardown for {{company}} — no call needed.
+— {{sender}}, {{title}}
+P.S. Wrong person? Point me to who owns {{pain}} and I'll disappear.
+
+FOLLOW-UP (day 3, same thread):
+{{firstName}} — floating this up. If {{pain}} isn't a priority, reply "later" and I'll check back next quarter. If it is, "send" gets the teardown today.
